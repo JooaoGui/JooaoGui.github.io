@@ -225,13 +225,15 @@
       <div>
         <span class="tag">cliente · no ar</span>
         <h3>Plataforma de imóveis</h3>
-        <p>Portal de anúncios de imóveis com área administrativa para a imobiliária e os corretores.</p>
+        <p>Portal de anúncios com painel para a imobiliária e os corretores. A API roda em produção no <b>Spring Boot 4.1</b> com Hibernate 7.</p>
         <ul>
-          <li>Busca com filtros avançados e aluguel por temporada.</li>
-          <li>Perfis de acesso (administrador e corretores) e fila de aprovação de anúncios.</li>
-          <li>Servidor Linux atrás do Cloudflare Tunnel, com HTTPS.</li>
+          <li><b>Fluxo de aprovação:</b> o anúncio do corretor só vai ao ar depois que o administrador aprova, e a reprovação volta com o motivo. O corretor também não apaga anúncio direto: ele pede a exclusão e o administrador decide.</li>
+          <li><b>Segurança:</b> login com JWT, limite de tentativas de login por IP e, quando alguém troca a senha, as sessões abertas com a senha antiga caem na hora.</li>
+          <li><b>Banco que evolui sem quebrar:</b> 11 migrações com Flyway. As que entraram com o site já no ar mantiveram os dados, os acessos e os anúncios publicados.</li>
+          <li><b>Detalhes que evitam dor de cabeça:</b> fotos comprimidas no servidor antes de ir para a CDN e código do imóvel (IM-0010) gerado pelo banco, sem repetir mesmo com dois cadastros ao mesmo tempo.</li>
+          <li><b>Infra:</b> servidor Linux com Nginx atrás do Cloudflare Tunnel, HTTPS e health check.</li>
         </ul>
-        <ul class="stack"><li>Java</li><li>Next.js</li><li>TypeScript</li><li>Linux</li><li>Cloudflare</li></ul>
+        <ul class="stack"><li>Spring Boot 4</li><li>Spring Security</li><li>JWT</li><li>PostgreSQL</li><li>Flyway</li><li>Next.js</li><li>Cloudflare</li></ul>
         <div class="links"><a href="https://nextempire.com.br/imoveis">Ver o site no ar</a></div>
       </div>
       <img src="assets/imoveis.png" alt="Página de busca da plataforma de imóveis, com filtros por tipo, cidade, quartos e valor, e os cards dos imóveis disponíveis" width="998" height="939" loading="lazy">
