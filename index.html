@@ -167,7 +167,7 @@
 
 <div class="wrap" style="padding-bottom:56px">
   <div class="stats">
-    <div class="stat"><b>9</b><span>PRs aceitos em projetos open source</span></div>
+    <div class="stat"><b>10</b><span>PRs aceitos em projetos open source</span></div>
     <div class="stat"><b>770+</b><span>classes do Spring Boot mapeadas pelo bootleap</span></div>
     <div class="stat"><b>2</b><span>bibliotecas de NF-e com código meu</span></div>
   </div>
@@ -267,6 +267,7 @@
 
     <h3 class="small">Aceitos</h3>
     <ul class="prs">
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/17">MobilityData/gtfs-validator-api #17</a><p>A imagem Docker deixava a JVM usar só 25% da memória do container. Agora usa 75% por padrão.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/16">MobilityData/gtfs-validator-api #16</a><p>Validar um feed por URL deixava o servidor acessar endereços internos e o endpoint de metadados da nuvem (SSRF). Agora a API só baixa de endereços públicos.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/15">MobilityData/gtfs-validator-api #15</a><p>A API passou a limitar quantas validações rodam ao mesmo tempo e responde 429 com <code>Retry-After</code> quando está cheia.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator/pull/2269">MobilityData/gtfs-validator #2269</a><p>Os avisos de viagem mais longa que o trajeto (shape) passaram a indicar a linha do <code>trips.txt</code> que causou o problema. Saiu na <a href="https://github.com/MobilityData/gtfs-validator/releases/tag/v9.0.0">versão 9.0.0</a> do validador.</p></div></li>
@@ -280,7 +281,6 @@
 
     <h3 class="small">Em revisão</h3>
     <ul class="prs">
-      <li><span class="badge review">review</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/17">MobilityData/gtfs-validator-api #17</a><p>A imagem Docker deixava a JVM usar só 25% da memória do container.</p></div></li>
       <li><span class="badge review">review</span><div><a href="https://github.com/spring-projects/spring-kafka/pull/4997">spring-projects/spring-kafka #4997</a><p>Os consumidores de fila (share consumers) ignoravam as propriedades configuradas no container.</p></div></li>
       <li><span class="badge review">review</span><div><a href="https://github.com/spring-projects/spring-data-jpa/pull/4436">spring-projects/spring-data-jpa #4436</a><p>Ordenar por um alias de HQL escrito sem <code>AS</code> quebrava a consulta.</p></div></li>
       <li><span class="badge review">review</span><div><a href="https://github.com/Shopify/hydrogen/pull/4421">Shopify/hydrogen #4421</a><p>O <code>gql check</code> quebrava quando o projeto e a pasta temporária ficavam em discos diferentes no Windows.</p></div></li>
