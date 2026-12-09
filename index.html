@@ -167,7 +167,7 @@
 
 <div class="wrap" style="padding-bottom:56px">
   <div class="stats">
-    <div class="stat"><b>10</b><span>PRs aceitos em projetos open source</span></div>
+    <div class="stat"><b>12</b><span>PRs aceitos em projetos open source</span></div>
     <div class="stat"><b>770+</b><span>classes do Spring Boot mapeadas pelo bootleap</span></div>
     <div class="stat"><b>2</b><span>bibliotecas de NF-e com código meu</span></div>
   </div>
@@ -283,6 +283,8 @@
 
     <h3 class="small">Aceitos</h3>
     <ul class="prs">
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/spring-projects/spring-kafka/pull/5044">spring-projects/spring-kafka #5044</a><p>Exceções marcadas para nova tentativa não eram tentadas de novo quando o lote inteiro falhava.</p></div></li>
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/spring-projects/spring-kafka/pull/4997">spring-projects/spring-kafka #4997</a><p>Os consumidores de fila (share consumers) ignoravam as propriedades configuradas no container.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/17">MobilityData/gtfs-validator-api #17</a><p>A imagem Docker deixava a JVM usar só 25% da memória do container. Agora usa 75% por padrão.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/16">MobilityData/gtfs-validator-api #16</a><p>Validar um feed por URL deixava o servidor acessar endereços internos e o endpoint de metadados da nuvem (SSRF). Agora a API só baixa de endereços públicos.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/15">MobilityData/gtfs-validator-api #15</a><p>A API passou a limitar quantas validações rodam ao mesmo tempo e responde 429 com <code>Retry-After</code> quando está cheia.</p></div></li>
@@ -297,7 +299,6 @@
 
     <h3 class="small">Em revisão</h3>
     <ul class="prs">
-      <li><span class="badge review">review</span><div><a href="https://github.com/spring-projects/spring-kafka/pull/4997">spring-projects/spring-kafka #4997</a><p>Os consumidores de fila (share consumers) ignoravam as propriedades configuradas no container.</p></div></li>
       <li><span class="badge review">review</span><div><a href="https://github.com/spring-projects/spring-data-jpa/pull/4436">spring-projects/spring-data-jpa #4436</a><p>Ordenar por um alias de HQL escrito sem <code>AS</code> quebrava a consulta.</p></div></li>
       <li><span class="badge review">review</span><div><a href="https://github.com/Shopify/hydrogen/pull/4421">Shopify/hydrogen #4421</a><p>O <code>gql check</code> quebrava quando o projeto e o pacote do Hydrogen ficavam em discos diferentes no Windows.</p></div></li>
       <li><span class="badge review">review</span><div><a href="https://github.com/androidx/media/pull/3575">androidx/media #3575</a><p>Leitura do descritor de áudio suplementar (DVB) no player de vídeo do Android.</p></div></li>
