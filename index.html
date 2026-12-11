@@ -167,7 +167,7 @@
 
 <div class="wrap" style="padding-bottom:56px">
   <div class="stats">
-    <div class="stat"><b>12</b><span>PRs aceitos em projetos open source</span></div>
+    <div class="stat"><b>13</b><span>PRs aceitos em projetos open source</span></div>
     <div class="stat"><b>770+</b><span>classes do Spring Boot mapeadas pelo bootleap</span></div>
     <div class="stat"><b>2</b><span>bibliotecas de NF-e com código meu</span></div>
   </div>
@@ -285,6 +285,7 @@
     <ul class="prs">
       <li><span class="badge merged">merged</span><div><a href="https://github.com/spring-projects/spring-kafka/pull/5044">spring-projects/spring-kafka #5044</a><p>Exceções marcadas para nova tentativa não eram tentadas de novo quando o lote inteiro falhava.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/spring-projects/spring-kafka/pull/4997">spring-projects/spring-kafka #4997</a><p>Os consumidores de fila (share consumers) ignoravam as propriedades configuradas no container.</p></div></li>
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/spring-projects/spring-amqp/pull/3929">spring-projects/spring-amqp #3929</a><p>O container de listener do AMQP 1.0 continuava parado quando <code>start()</code> era chamado logo depois de <code>stop()</code>.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/17">MobilityData/gtfs-validator-api #17</a><p>A imagem Docker deixava a JVM usar só 25% da memória do container. Agora usa 75% por padrão.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/16">MobilityData/gtfs-validator-api #16</a><p>Validar um feed por URL deixava o servidor acessar endereços internos e o endpoint de metadados da nuvem (SSRF). Agora a API só baixa de endereços públicos.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/15">MobilityData/gtfs-validator-api #15</a><p>A API passou a limitar quantas validações rodam ao mesmo tempo e responde 429 com <code>Retry-After</code> quando está cheia.</p></div></li>
