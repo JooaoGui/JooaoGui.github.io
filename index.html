@@ -167,7 +167,7 @@
 
 <div class="wrap" style="padding-bottom:56px">
   <div class="stats">
-    <div class="stat"><b>14</b><span>PRs aceitos em projetos open source</span></div>
+    <div class="stat"><b>20</b><span>PRs aceitos em projetos open source</span></div>
     <div class="stat"><b>770+</b><span>classes do Spring Boot mapeadas pelo bootleap</span></div>
     <div class="stat"><b>2</b><span>bibliotecas de NF-e com código meu</span></div>
   </div>
@@ -283,27 +283,36 @@
 
     <h3 class="small">Aceitos</h3>
     <ul class="prs">
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/androidx/media/pull/3575">androidx/media #3575</a><p>O player de vídeo do Android (Media3/ExoPlayer) passou a reconhecer faixas de audiodescrição marcadas pelo descritor de áudio suplementar do DVB.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/spring-projects/spring-kafka/pull/5044">spring-projects/spring-kafka #5044</a><p>Exceções marcadas para nova tentativa não eram tentadas de novo quando o lote inteiro falhava.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/spring-projects/spring-kafka/pull/4997">spring-projects/spring-kafka #4997</a><p>Os consumidores de fila (share consumers) ignoravam as propriedades configuradas no container.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/spring-projects/spring-amqp/pull/3931">spring-projects/spring-amqp #3931</a><p>Se um consumidor falhava ao iniciar, o container de listener do AMQP 1.0 ficava ligado pela metade. Agora o <code>start()</code> cria todos os consumidores ou nenhum, e dá para tentar de novo.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/spring-projects/spring-amqp/pull/3929">spring-projects/spring-amqp #3929</a><p>O container de listener do AMQP 1.0 continuava parado quando <code>start()</code> era chamado logo depois de <code>stop()</code>.</p></div></li>
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gbfs-validator-java/pull/215">MobilityData/gbfs-validator-java #215</a><p>Os testes da CLI passaram a usar um servidor WireMock local em vez de uma requisição real.</p></div></li>
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gbfs-validator-java/pull/214">MobilityData/gbfs-validator-java #214</a><p>O validador passou a exigir <code>default_pricing_plan_id</code> quando um feed GBFS 3.x informa planos de preço.</p></div></li>
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gbfs-validator-java/pull/213">MobilityData/gbfs-validator-java #213</a><p>A API passou a responder 400 quando <code>feedUrl</code> falta ou é inválida.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/17">MobilityData/gtfs-validator-api #17</a><p>A imagem Docker deixava a JVM usar só 25% da memória do container. Agora usa 75% por padrão.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/16">MobilityData/gtfs-validator-api #16</a><p>Validar um feed por URL deixava o servidor acessar endereços internos e o endpoint de metadados da nuvem (SSRF). Agora a API só baixa de endereços públicos.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/15">MobilityData/gtfs-validator-api #15</a><p>A API passou a limitar quantas validações rodam ao mesmo tempo e responde 429 com <code>Retry-After</code> quando está cheia.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator/pull/2269">MobilityData/gtfs-validator #2269</a><p>Os avisos de viagem mais longa que o trajeto (shape) passaram a indicar a linha do <code>trips.txt</code> que causou o problema. Saiu na <a href="https://github.com/MobilityData/gtfs-validator/releases/tag/v9.0.0">versão 9.0.0</a> do validador.</p></div></li>
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/jhipster/generator-jhipster/pull/36463">jhipster/generator-jhipster #36463</a><p>Campos com uma letra minúscula logo após o prefixo do acessor (como <code>getkValue</code>) sumiam do JSON com o Jackson 3.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/jhipster/generator-jhipster/pull/36652">jhipster/generator-jhipster #36652</a><p>Um pattern de campo com escape (como <code>\-</code>) quebrava o lint dos apps React gerados. Saiu na <a href="https://github.com/jhipster/generator-jhipster/releases/tag/v10.0.0-beta.0">versão 10.0.0-beta.0</a>.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/Samuel-Oliveira/Java_CTe/pull/55">Samuel-Oliveira/Java_CTe #55</a><p>No CT-e, o cálculo do IBS/CBS dava NullPointerException quando uma classificação vinha sem cClassTrib.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/Samuel-Oliveira/Java_CTe/pull/54">Samuel-Oliveira/Java_CTe #54</a><p>No CT-e, um cClassTrib inválido ou vazio herdava a classificação do IBS/CBS da prestação anterior em vez de dar erro.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/wmixvideo/nfe/pull/1230">wmixvideo/nfe #1230</a><p>O DANFE da NFC-e passou a aceitar XML com prefixo de namespace, que antes dava "XML inválido".</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/jhipster/generator-jhipster/pull/36461">jhipster/generator-jhipster #36461</a><p>Os apps gerados quebravam o cadastro em computadores configurados em turco, por causa de minúsculas sem Locale. Saiu na <a href="https://github.com/jhipster/generator-jhipster/releases/tag/v10.0.0-beta.0">versão 10.0.0-beta.0</a>.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/Samuel-Oliveira/Java_NFe/pull/369">Samuel-Oliveira/Java_NFe #369</a><p>O DANFE passou a imprimir o regime de apuração do IBS e da CBS, da reforma tributária.</p></div></li>
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/aaif-goose/goose/pull/13708">aaif-goose/goose #13708</a><p>O instalador do Windows passou a orientar o PATH com a pasta em que o programa foi instalado de verdade.</p></div></li>
     </ul>
 
     <h3 class="small">Em revisão</h3>
     <ul class="prs">
+      <li><span class="badge review">review</span><div><a href="https://github.com/spring-projects/spring-batch/pull/5726">spring-projects/spring-batch #5726</a><p>Volta a permitir iniciar jobs registrados pelo nome com <code>Properties</code>.</p></div></li>
+      <li><span class="badge review">review</span><div><a href="https://github.com/spring-projects/spring-batch/pull/5724">spring-projects/spring-batch #5724</a><p>Busca instâncias de job pelo status da última execução, com o filtro antes da paginação.</p></div></li>
+      <li><span class="badge review">review</span><div><a href="https://github.com/confluentinc/ksql/pull/11262">confluentinc/ksql #11262</a><p><code>AVG</code> sem nenhum valor passa a retornar <code>null</code> em vez de zero.</p></div></li>
+      <li><span class="badge review">review</span><div><a href="https://github.com/MobilityData/gtfs-validator/pull/2320">MobilityData/gtfs-validator #2320</a><p>O validador deixa de cobrar letreiro (headsign) em viagens totalmente sob demanda.</p></div></li>
       <li><span class="badge review">review</span><div><a href="https://github.com/spring-projects/spring-data-jpa/pull/4436">spring-projects/spring-data-jpa #4436</a><p>Ordenar por um alias de HQL escrito sem <code>AS</code> quebrava a consulta.</p></div></li>
       <li><span class="badge review">review</span><div><a href="https://github.com/Shopify/hydrogen/pull/4421">Shopify/hydrogen #4421</a><p>O <code>gql check</code> quebrava quando o projeto e o pacote do Hydrogen ficavam em discos diferentes no Windows.</p></div></li>
-      <li><span class="badge review">review</span><div><a href="https://github.com/androidx/media/pull/3575">androidx/media #3575</a><p>Leitura do descritor de áudio suplementar (DVB) no player de vídeo do Android.</p></div></li>
     </ul>
     <p><a href="https://github.com/JooaoGui">Ver todos no GitHub</a></p>
   </div>

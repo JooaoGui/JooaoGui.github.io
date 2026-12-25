@@ -167,7 +167,7 @@
 
 <div class="wrap" style="padding-bottom:56px">
   <div class="stats">
-    <div class="stat"><b>14</b><span>pull requests merged in open-source projects</span></div>
+    <div class="stat"><b>20</b><span>pull requests merged in open-source projects</span></div>
     <div class="stat"><b>770+</b><span>Spring Boot classes mapped by bootleap</span></div>
     <div class="stat"><b>2</b><span>Brazilian e-invoicing libraries with my code</span></div>
   </div>
@@ -283,27 +283,36 @@
 
     <h3 class="small">Merged</h3>
     <ul class="prs">
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/androidx/media/pull/3575">androidx/media #3575</a><p>Android's video player (Media3/ExoPlayer) now recognizes audio description tracks marked with the DVB supplementary audio descriptor.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/spring-projects/spring-kafka/pull/5044">spring-projects/spring-kafka #5044</a><p>Exceptions marked as retryable were not retried when a whole batch failed.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/spring-projects/spring-kafka/pull/4997">spring-projects/spring-kafka #4997</a><p>Share consumers (Kafka queues) ignored the properties set on the container.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/spring-projects/spring-amqp/pull/3931">spring-projects/spring-amqp #3931</a><p>If one consumer failed to start, the AMQP 1.0 listener container ended up half started. Now <code>start()</code> builds all consumers or none, so it can be retried.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/spring-projects/spring-amqp/pull/3929">spring-projects/spring-amqp #3929</a><p>The AMQP 1.0 listener container stayed stopped when <code>start()</code> was called right after <code>stop()</code>.</p></div></li>
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gbfs-validator-java/pull/215">MobilityData/gbfs-validator-java #215</a><p>The CLI tests now use a local WireMock server instead of a live request.</p></div></li>
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gbfs-validator-java/pull/214">MobilityData/gbfs-validator-java #214</a><p>The validator now requires <code>default_pricing_plan_id</code> when a GBFS 3.x feed provides pricing plans.</p></div></li>
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gbfs-validator-java/pull/213">MobilityData/gbfs-validator-java #213</a><p>The API now answers 400 when <code>feedUrl</code> is missing or malformed.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/17">MobilityData/gtfs-validator-api #17</a><p>The Docker image let the JVM use only 25% of the container memory. It now gets 75% by default.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/16">MobilityData/gtfs-validator-api #16</a><p>Validating a feed by URL let the server reach internal addresses and the cloud metadata endpoint (SSRF). The API now only downloads from public addresses.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator-api/pull/15">MobilityData/gtfs-validator-api #15</a><p>The API now caps how many validations run at once and answers 429 with <code>Retry-After</code> when it's full.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/MobilityData/gtfs-validator/pull/2269">MobilityData/gtfs-validator #2269</a><p>The notices for trips longer than their shape now point to the <code>trips.txt</code> row that caused them. Shipped in <a href="https://github.com/MobilityData/gtfs-validator/releases/tag/v9.0.0">version 9.0.0</a> of the validator.</p></div></li>
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/jhipster/generator-jhipster/pull/36463">jhipster/generator-jhipster #36463</a><p>Fields with a lowercase letter right after the accessor prefix (like <code>getkValue</code>) disappeared from the JSON with Jackson 3.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/jhipster/generator-jhipster/pull/36652">jhipster/generator-jhipster #36652</a><p>A field pattern with an escape (like <code>\-</code>) broke the lint of generated React apps. Shipped in <a href="https://github.com/jhipster/generator-jhipster/releases/tag/v10.0.0-beta.0">version 10.0.0-beta.0</a>.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/Samuel-Oliveira/Java_CTe/pull/55">Samuel-Oliveira/Java_CTe #55</a><p>In CT-e (Brazilian freight invoices), the IBS/CBS tax calculation threw a NullPointerException when a classification came without cClassTrib.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/Samuel-Oliveira/Java_CTe/pull/54">Samuel-Oliveira/Java_CTe #54</a><p>In CT-e, an invalid or empty cClassTrib reused the previous item's IBS/CBS tax classification instead of failing.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/wmixvideo/nfe/pull/1230">wmixvideo/nfe #1230</a><p>The NFC-e receipt (DANFE) now accepts XML with a namespace prefix, which used to fail as "invalid XML".</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/jhipster/generator-jhipster/pull/36461">jhipster/generator-jhipster #36461</a><p>Generated apps broke sign-up on machines set to Turkish, because of lowercasing without a Locale. Shipped in <a href="https://github.com/jhipster/generator-jhipster/releases/tag/v10.0.0-beta.0">version 10.0.0-beta.0</a>.</p></div></li>
       <li><span class="badge merged">merged</span><div><a href="https://github.com/Samuel-Oliveira/Java_NFe/pull/369">Samuel-Oliveira/Java_NFe #369</a><p>The DANFE now prints the IBS/CBS tax regime from Brazil's tax reform.</p></div></li>
+      <li><span class="badge merged">merged</span><div><a href="https://github.com/aaif-goose/goose/pull/13708">aaif-goose/goose #13708</a><p>The Windows installer now prints PATH guidance for the directory it actually installed to.</p></div></li>
     </ul>
 
     <h3 class="small">In review</h3>
     <ul class="prs">
+      <li><span class="badge review">review</span><div><a href="https://github.com/spring-projects/spring-batch/pull/5726">spring-projects/spring-batch #5726</a><p>Restores launching registered jobs by name with <code>Properties</code>.</p></div></li>
+      <li><span class="badge review">review</span><div><a href="https://github.com/spring-projects/spring-batch/pull/5724">spring-projects/spring-batch #5724</a><p>Finds job instances by the status of their latest execution, filtering before pagination.</p></div></li>
+      <li><span class="badge review">review</span><div><a href="https://github.com/confluentinc/ksql/pull/11262">confluentinc/ksql #11262</a><p><code>AVG</code> with no values returns <code>null</code> instead of zero.</p></div></li>
+      <li><span class="badge review">review</span><div><a href="https://github.com/MobilityData/gtfs-validator/pull/2320">MobilityData/gtfs-validator #2320</a><p>The validator stops asking for a headsign on fully demand-responsive trips.</p></div></li>
       <li><span class="badge review">review</span><div><a href="https://github.com/spring-projects/spring-data-jpa/pull/4436">spring-projects/spring-data-jpa #4436</a><p>Sorting by an HQL alias written without <code>AS</code> broke the query.</p></div></li>
       <li><span class="badge review">review</span><div><a href="https://github.com/Shopify/hydrogen/pull/4421">Shopify/hydrogen #4421</a><p><code>gql check</code> broke when the project and the Hydrogen package were on different Windows drives.</p></div></li>
-      <li><span class="badge review">review</span><div><a href="https://github.com/androidx/media/pull/3575">androidx/media #3575</a><p>Reads the DVB supplementary audio descriptor in Android's video player.</p></div></li>
     </ul>
     <p><a href="https://github.com/JooaoGui">See them all on GitHub</a></p>
   </div>
